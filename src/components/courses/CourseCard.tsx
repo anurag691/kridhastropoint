@@ -29,7 +29,7 @@ export function CourseCard({ course }: { course: Course }) {
   )
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sage/35 bg-paper shadow-[var(--shadow-lift)] transition-all duration-500 hover:-translate-y-1.5 hover:border-orange/35 hover:shadow-[var(--shadow-soft)]">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-orange/20 bg-paper shadow-[var(--shadow-lift)] transition-all duration-500 hover:-translate-y-1.5 hover:border-orange/45 hover:shadow-[var(--shadow-soft)]">
       <Link to={course.detailPath} className="relative aspect-[16/11] overflow-hidden block">
         <Media src={course.image} className="absolute inset-0" imgClassName="group-hover:scale-110" veil="bottom" />
         <span className="absolute bottom-3 left-3 z-[2] rounded-full font-mono text-[10px] uppercase tracking-[0.2em] text-cream bg-orange/85 px-3 py-1">
@@ -61,7 +61,7 @@ export function CourseCard({ course }: { course: Course }) {
           <LinkButton to={course.detailPath} variant="secondary" size="sm" className="w-full">
             {t.gurukul.viewCurriculum}
           </LinkButton>
-          <LinkButton to={wa} external variant="ghost" size="sm" className="w-full border border-sage/40">
+          <LinkButton to={wa} external variant="ghost" size="sm" className="w-full border border-orange/25">
             <MessageCircle className="size-3.5 text-orange" />
             {t.gurukul.enquire}
           </LinkButton>

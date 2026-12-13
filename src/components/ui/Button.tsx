@@ -15,7 +15,7 @@ type Common = {
 const variants: Record<Variant, string> = {
   primary:
     'bg-orange text-cream hover:bg-orange-deep shadow-[0_12px_32px_-12px_rgba(229,107,46,0.65)]',
-  secondary: 'bg-grove text-cream hover:bg-leaf',
+  secondary: 'bg-ink text-cream hover:bg-cosmic',
   ghost: 'bg-transparent text-ink hover:bg-mist',
   gold: 'bg-transparent border border-orange/55 text-orange hover:bg-orange/10',
   'outline-light': 'bg-transparent border border-peach/50 text-peach hover:bg-white/10',

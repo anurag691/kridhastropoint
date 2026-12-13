@@ -86,9 +86,14 @@ export function CourseDirectory() {
       {filtered.length === 0 ? (
         <p className={`text-cosmic/60 ${isHi ? 'font-hindi' : ''}`}>{t.common.noCourses}</p>
       ) : (
-        <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6 md:gap-8">
+        <div className="flex flex-wrap justify-center gap-6 md:gap-8">
           {filtered.map((course) => (
-            <CourseCard key={course.id} course={course} />
+            <div
+              key={course.id}
+              className="w-full sm:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1.334rem)]"
+            >
+              <CourseCard course={course} />
+            </div>
           ))}
         </div>
       )}

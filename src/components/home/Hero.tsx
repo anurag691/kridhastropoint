@@ -14,7 +14,7 @@ export function Hero() {
   )
 
   return (
-    <section className="relative min-h-[100svh] overflow-hidden bg-grove">
+    <section className="relative min-h-[100svh] overflow-hidden bg-ink">
       <motion.img
         src={images.hero}
         alt=""
@@ -24,8 +24,8 @@ export function Hero() {
         className="absolute inset-0 h-full w-full object-cover"
         fetchPriority="high"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-grove/92 via-grove/70 to-orange/25" />
-      <div className="absolute inset-0 bg-gradient-to-t from-grove/88 via-transparent to-sage/30" />
+      <div className="absolute inset-0 bg-gradient-to-r from-ink/94 via-cosmic/72 to-orange/30" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-transparent to-orange/20" />
       <div className="pointer-events-none absolute -left-20 top-24 size-72 rounded-full bg-orange/30 blur-3xl" />
       <div className="pointer-events-none absolute right-10 bottom-24 size-80 rounded-full bg-sage/25 blur-3xl" />
 
@@ -103,7 +103,7 @@ export function Hero() {
               alt="Pt. Dev Tiwari — Kridha Astro Point"
               className="h-full w-full object-cover object-top"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-grove/85 via-grove/35 to-transparent p-6">
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 via-cosmic/45 to-transparent p-6">
               <p className="label-mono text-orange-soft mb-1">Founder</p>
               <p className="font-display text-2xl text-cream">Pt. Dev Tiwari</p>
               <p className="text-sm text-peach/80 mt-1">Sector 75, Greater Faridabad</p>

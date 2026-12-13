@@ -7,10 +7,10 @@ export function Footer() {
   const { t, lang, isHi } = useLanguage()
 
   return (
-    <footer className="bg-gradient-to-br from-grove via-[#4f7358] to-[#5d8264] text-peach/85 grain relative overflow-hidden">
+    <footer className="bg-gradient-to-br from-ink via-cosmic to-orange-deep text-peach/85 grain relative overflow-hidden">
       <div className="absolute inset-x-0 top-0 h-44 opacity-35 pointer-events-none">
         <img src={images.orangeSky} alt="" className="h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-grove" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-ink" />
       </div>
       <div className="container-premium section-pad relative z-10 py-16 md:py-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
