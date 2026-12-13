@@ -1,0 +1,86 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-orange: #e56b2e;
+  --color-orange-deep: #c4531f;
+  --color-orange-soft: #f4a26c;
+  --color-peach: #f8d9c0;
+  --color-coral: #ef8a4a;
+  --color-mist: #e8f1e5;
+  --color-sage: #a8c4a0;
+  --color-leaf: #6f9a6a;
+  --color-grove: #3d5c42;
+  --color-fern: #c5d9bf;
+  --color-ink: #1c2a22;
+  --color-ink-soft: #2f4036;
+  --color-cream: #fbf8f3;
+  --color-sand: #f1e7da;
+  --color-paper: #fffdf9;
+  --color-stone: #6b756e;
+  --color-midnight: #1c2a22;
+  --color-cosmic: #2f4036;
+  --color-navy: #24352c;
+  --color-gold: #e56b2e;
+  --color-champagne: #f8d9c0;
+  --color-ivory: #fbf8f3;
+  --color-plum: #3d5c42;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-hindi: "Noto Serif Devanagari", "Cormorant Garamond", serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --shadow-soft: 0 24px 70px -30px rgb(28 42 34 / 0.35);
+  --shadow-lift: 0 14px 36px -18px rgb(229 107 46 / 0.22);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  body {
+    @apply bg-cream text-ink font-body antialiased overflow-x-hidden;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 10% -10%, rgb(229 107 46 / 0.12), transparent 55%),
+      radial-gradient(ellipse 70% 45% at 95% 5%, rgb(168 196 160 / 0.22), transparent 50%),
+      radial-gradient(ellipse 60% 40% at 50% 100%, rgb(197 217 191 / 0.25), transparent 45%);
+  }
+  ::selection { @apply bg-orange/30 text-ink; }
+  h1, h2, h3, h4 { @apply font-display font-medium tracking-tight; }
+  img { @apply max-w-full; }
+  .font-hindi { font-family: var(--font-hindi); }
+  .text-balance { text-wrap: balance; }
+}
+
+@layer components {
+  .img-cover { @apply h-full w-full object-cover; }
+  .media-frame { @apply relative overflow-hidden bg-mist; }
+  .media-frame::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 0 1px rgb(229 107 46 / 0.12);
+  }
+  .veil-bottom {
+    background: linear-gradient(to top, rgb(28 42 34 / 0.88) 0%, rgb(28 42 34 / 0.35) 48%, transparent 100%);
+  }
+  .veil-side {
+    background: linear-gradient(115deg, rgb(28 42 34 / 0.9) 0%, rgb(28 42 34 / 0.62) 40%, rgb(229 107 46 / 0.18) 100%);
+  }
+  .label-mono { @apply font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.28em] text-orange; }
+}
+
+@layer utilities {
+  .grain::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+  .section-pad { @apply px-5 sm:px-8 lg:px-12 xl:px-16; }
+  .container-premium { @apply mx-auto w-full max-w-7xl; }
+}
