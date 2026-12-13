@@ -29,32 +29,24 @@ export function Hero() {
       <div className="pointer-events-none absolute -left-20 top-24 size-72 rounded-full bg-orange/30 blur-3xl" />
       <div className="pointer-events-none absolute right-10 bottom-24 size-80 rounded-full bg-sage/25 blur-3xl" />
 
-      <div className="relative z-10 container-premium section-pad grid lg:grid-cols-[1.15fr_0.85fr] gap-8 lg:gap-10 items-end min-h-[100svh] pt-24 sm:pt-28 md:pt-32 pb-24 sm:pb-20">
-        <div className="pb-4 sm:pb-8 min-w-0">
+      <div className="relative z-10 container-premium section-pad grid lg:grid-cols-[1.15fr_0.85fr] gap-6 lg:gap-10 items-end min-h-[100svh] pt-[5.5rem] sm:pt-28 md:pt-32 pb-16 sm:pb-20">
+        <div className="pb-2 sm:pb-8 min-w-0">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            className="mb-6 sm:mb-7 lg:hidden overflow-hidden rounded-2xl border border-peach/30 aspect-[5/4] w-full max-w-sm shadow-[var(--shadow-soft)]"
+            className="mb-5 lg:hidden overflow-hidden rounded-2xl border border-peach/30 aspect-[16/10] w-full max-w-[18rem] sm:max-w-sm shadow-[var(--shadow-soft)]"
           >
             <img src={images.founder} alt="Pt. Dev Tiwari" className="h-full w-full object-cover object-top" />
           </motion.div>
 
-          <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="label-mono mb-3 sm:mb-4 text-[10px] sm:text-[11px] tracking-[0.2em] sm:tracking-[0.28em]">
+          <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="label-mono mb-3 text-[9px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.28em]">
             {t.hero.eyebrow}
-          </motion.p>
-          <motion.p
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.05 }}
-            className="font-display text-peach text-base sm:text-xl md:text-2xl tracking-[0.08em] sm:tracking-[0.14em] mb-2 sm:mb-3"
-          >
-            KRIDHA ASTRO POINT
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1, duration: 0.85 }}
-            className={`font-display text-[2rem] sm:text-5xl md:text-6xl lg:text-[4.2rem] leading-[1.1] text-cream text-balance break-words ${isHi ? 'font-hindi' : ''}`}
+            className={`font-display text-[1.7rem] sm:text-5xl md:text-6xl lg:text-[4.2rem] leading-[1.15] text-cream text-balance break-words ${isHi ? 'font-hindi' : ''}`}
           >
             {t.hero.title}
           </motion.h1>
@@ -62,7 +54,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className={`mt-5 max-w-xl text-lg text-peach/90 ${isHi ? 'font-hindi' : ''}`}
+            className={`mt-3 sm:mt-5 max-w-xl text-sm sm:text-lg text-peach/90 ${isHi ? 'font-hindi' : ''}`}
           >
             {t.hero.supporting}
           </motion.p>
@@ -70,7 +62,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.28 }}
-            className="mt-3 font-hindi text-lg text-fern"
+            className="mt-2 sm:mt-3 font-hindi text-sm sm:text-lg text-fern"
           >
             {t.hero.hindi}
           </motion.p>
@@ -78,7 +70,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35 }}
-            className={`mt-6 max-w-xl text-sm md:text-base leading-relaxed text-cream/70 ${isHi ? 'font-hindi' : ''}`}
+            className={`mt-4 sm:mt-6 max-w-xl text-sm md:text-base leading-relaxed text-cream/70 ${isHi ? 'font-hindi' : ''}`}
           >
             {t.hero.body}
           </motion.p>

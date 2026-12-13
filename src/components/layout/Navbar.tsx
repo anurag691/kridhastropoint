@@ -49,26 +49,23 @@ export function Navbar() {
     <>
       <header
         className={cn(
-          'fixed inset-x-0 top-0 z-50 transition-all duration-500',
+          'fixed inset-x-0 top-0 z-50 transition-all duration-500 pt-[env(safe-area-inset-top)]',
           scrolled || open
             ? 'bg-ink/95 backdrop-blur-md border-b border-orange/20 shadow-[var(--shadow-soft)]'
             : 'bg-gradient-to-b from-ink/80 to-transparent',
         )}
       >
-        <div className="container-premium section-pad flex min-h-16 items-center gap-3 py-2.5 sm:py-3">
-          <Link to="/" className="group flex shrink-0 flex-col justify-center gap-0.5">
-            <span className="font-display text-[0.95rem] sm:text-lg md:text-xl leading-[1.15] tracking-[0.04em] text-cream group-hover:text-peach transition-colors">
+        <div className="container-premium section-pad flex h-14 sm:h-16 items-center justify-between gap-2">
+          <Link to="/" className="group min-w-0 flex-1 overflow-hidden pr-2">
+            <span className="block truncate font-display text-[0.85rem] sm:text-lg md:text-xl leading-tight tracking-[0.03em] text-cream group-hover:text-peach transition-colors">
               KRIDHA ASTRO POINT
             </span>
-            <span className="hidden md:block font-mono text-[8px] lg:text-[9px] leading-none uppercase tracking-[0.14em] text-orange/90">
+            <span className="mt-0.5 hidden md:block truncate font-mono text-[8px] lg:text-[9px] leading-none uppercase tracking-[0.14em] text-orange/90">
               Cosmic Wisdom · Conscious Living
             </span>
           </Link>
 
-          <nav
-            className="hidden 2xl:flex flex-1 min-w-0 items-center justify-end gap-3 px-4"
-            aria-label="Primary"
-          >
+          <nav className="hidden min-[1400px]:flex shrink-0 items-center gap-3 lg:gap-4" aria-label="Primary">
             {links.map((link) => (
               <NavLink
                 key={link.to}
@@ -85,28 +82,38 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="ml-auto 2xl:ml-0 flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={toggleLang}
-              className="rounded-full border border-peach/30 px-2 py-1 sm:px-2.5 sm:py-1.5 font-mono text-[10px] sm:text-[11px] tracking-wider text-peach hover:border-orange hover:text-orange transition-colors"
+              className="rounded-full border border-peach/30 px-2 py-1 font-mono text-[10px] sm:text-[11px] tracking-wider text-peach hover:border-orange hover:text-orange transition-colors"
               aria-label={lang === 'en' ? 'Switch to Hindi' : 'Switch to English'}
             >
               {lang === 'en' ? 'हिंदी' : 'EN'}
             </button>
 
-            <LinkButton to={wa} external variant="outline-light" size="sm" className="hidden lg:inline-flex">
+            <a
+              href={wa}
+              target="_blank"
+              rel="noreferrer"
+              className="hidden sm:inline-flex size-9 items-center justify-center rounded-full border border-peach/40 text-peach hover:border-orange hover:text-orange transition-colors min-[1400px]:hidden"
+              aria-label={t.nav.whatsapp}
+            >
+              <MessageCircle className="size-4" />
+            </a>
+
+            <LinkButton to={wa} external variant="outline-light" size="sm" className="hidden min-[1400px]:inline-flex">
               <MessageCircle className="size-3.5" />
               {t.nav.whatsapp}
             </LinkButton>
 
-            <LinkButton to="/contact" variant="primary" size="sm" className="hidden xl:inline-flex">
+            <LinkButton to="/contact" variant="primary" size="sm" className="hidden min-[1400px]:inline-flex">
               {t.nav.book}
             </LinkButton>
 
             <button
               type="button"
-              className="2xl:hidden inline-flex size-9 sm:size-10 items-center justify-center rounded-full border border-peach/25 text-cream"
+              className="inline-flex size-9 items-center justify-center rounded-full border border-peach/40 bg-ink/40 text-cream min-[1400px]:hidden"
               aria-expanded={open}
               aria-controls="mobile-nav"
               onClick={() => setOpen((v) => !v)}
@@ -120,7 +127,10 @@ export function Navbar() {
 
       <div
         id="mobile-nav"
-        className={cn('fixed inset-0 z-40 2xl:hidden transition-all duration-500', open ? 'pointer-events-auto' : 'pointer-events-none')}
+        className={cn(
+          'fixed inset-0 z-40 min-[1400px]:hidden transition-all duration-500',
+          open ? 'pointer-events-auto' : 'pointer-events-none',
+        )}
       >
         <button
           type="button"
@@ -130,18 +140,18 @@ export function Navbar() {
         />
         <aside
           className={cn(
-            'absolute right-0 top-0 h-full w-[min(100%,22rem)] bg-ink-soft border-l border-orange/25 p-8 pt-24 shadow-[var(--shadow-soft)] transition-transform duration-500',
+            'absolute right-0 top-0 h-full w-[min(100%,20rem)] bg-ink-soft border-l border-orange/25 p-6 pt-[calc(4.5rem+env(safe-area-inset-top))] shadow-[var(--shadow-soft)] transition-transform duration-500',
             open ? 'translate-x-0' : 'translate-x-full',
           )}
         >
-          <nav className="flex flex-col gap-5" aria-label="Mobile">
+          <nav className="flex flex-col gap-4" aria-label="Mobile">
             {links.map((link) => (
               <NavLink
                 key={link.to}
                 to={link.to}
                 className={({ isActive }) =>
                   cn(
-                    'font-display text-2xl transition-colors',
+                    'font-display text-xl sm:text-2xl transition-colors',
                     isActive ? 'text-orange' : 'text-cream hover:text-peach',
                     isHi && 'font-hindi',
                   )
@@ -151,7 +161,7 @@ export function Navbar() {
               </NavLink>
             ))}
           </nav>
-          <div className="mt-10 flex flex-col gap-3">
+          <div className="mt-8 flex flex-col gap-3">
             <LinkButton to="/contact" variant="primary" size="md" className="w-full">
               {t.nav.book}
             </LinkButton>
