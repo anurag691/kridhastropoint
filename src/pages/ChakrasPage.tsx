@@ -35,12 +35,14 @@ export function ChakrasPage() {
         </LinkButton>
       </PageHero>
 
-      <Section tone="dark">
+      <Section tone="sand">
         <Reveal>
-          <ChakraExplorer />
-          <p className={`mt-6 text-xs text-champagne/50 max-w-3xl ${isHi ? 'font-hindi' : ''}`}>
-            {t.spiritual.chakrasNote}
-          </p>
+          <div className="rounded-3xl border border-orange/15 bg-paper p-5 sm:p-8 shadow-[var(--shadow-lift)]">
+            <ChakraExplorer />
+            <p className={`mt-6 text-xs text-stone max-w-3xl ${isHi ? 'font-hindi' : ''}`}>
+              {t.spiritual.chakrasNote}
+            </p>
+          </div>
         </Reveal>
       </Section>
 

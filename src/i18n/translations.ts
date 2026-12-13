@@ -54,7 +54,7 @@ export const translations = {
     spiritual: {
       heading: 'Awaken Your Inner Potential',
       subtitle: 'Explore the traditional practices of mantra, meditation, chakra education and spiritual discipline.',
-      chakrasTitle: 'Discover the Seven Chakras. Understand the Energy Within.',
+      chakrasTitle: 'Seven Chakras — Energy Within',
       chakrasBody:
         'Explore the traditional seven-chakra system through structured learning, meditation, mantra practices, guided visualisation and self-awareness exercises.',
       chakrasNote:
@@ -254,7 +254,7 @@ export const translations = {
     spiritual: {
       heading: 'अपनी आंतरिक क्षमता जगाएँ',
       subtitle: 'मंत्र, ध्यान, चक्र शिक्षा और आध्यात्मिक अनुशासन की पारंपरिक साधनाएँ।',
-      chakrasTitle: 'सात चक्रों को जानें। भीतर की ऊर्जा को समझें।',
+      chakrasTitle: 'सात चक्र — भीतर की ऊर्जा',
       chakrasBody:
         'संरचित अधिगम, ध्यान, मंत्र अभ्यास, निर्देशित कल्पना और आत्म-जागरूकता अभ्यासों के माध्यम से पारंपरिक सात-चक्र प्रणाली का अन्वेषण करें।',
       chakrasNote:
