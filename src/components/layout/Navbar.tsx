@@ -51,8 +51,8 @@ export function Navbar() {
         className={cn(
           'fixed inset-x-0 top-0 z-50 transition-all duration-500 pt-[env(safe-area-inset-top)]',
           scrolled || open
-            ? 'bg-ink/95 backdrop-blur-md border-b border-orange/20 shadow-[var(--shadow-soft)]'
-            : 'bg-gradient-to-b from-ink/80 to-transparent',
+            ? 'bg-grove/95 backdrop-blur-md border-b border-orange/20 shadow-[var(--shadow-soft)]'
+            : 'bg-gradient-to-b from-grove/75 to-transparent',
         )}
       >
         <div className="container-premium section-pad flex h-14 sm:h-16 items-center gap-2">
@@ -108,7 +108,7 @@ export function Navbar() {
 
             <button
               type="button"
-              className="inline-flex size-9 items-center justify-center rounded-full border border-peach/40 bg-ink/50 text-cream min-[1400px]:hidden"
+              className="inline-flex size-9 items-center justify-center rounded-full border border-peach/40 bg-grove/55 text-cream min-[1400px]:hidden"
               aria-expanded={open}
               aria-controls="mobile-nav"
               onClick={() => setOpen((v) => !v)}
@@ -135,7 +135,7 @@ export function Navbar() {
         />
         <aside
           className={cn(
-            'absolute right-0 top-0 h-full w-[min(100%,20rem)] bg-ink-soft border-l border-orange/25 p-6 pt-[calc(4.5rem+env(safe-area-inset-top))] shadow-[var(--shadow-soft)] transition-transform duration-500',
+            'absolute right-0 top-0 h-full w-[min(100%,20rem)] bg-grove border-l border-orange/25 p-6 pt-[calc(4.5rem+env(safe-area-inset-top))] shadow-[var(--shadow-soft)] transition-transform duration-500',
             open ? 'translate-x-0' : 'translate-x-full',
           )}
         >

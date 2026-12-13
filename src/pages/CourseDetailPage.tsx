@@ -12,6 +12,8 @@ import { whatsappUrl } from '@/lib/utils'
 export function CourseDetailPage() {
   const { slug } = useParams()
   const { t, lang, isHi } = useLanguage()
+  if (slug === 'astrology') return <Navigate to="/courses/basic-astrology" replace />
+
   const course = courses.find((c) => c.slug === slug)
 
   if (!course) return <Navigate to="/courses" replace />

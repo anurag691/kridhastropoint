@@ -22,10 +22,10 @@ export function PageHero({
   const bg = image ?? images.orangeSky
 
   return (
-    <section className="relative overflow-hidden pt-24 pb-14 sm:pt-32 sm:pb-20 md:pt-40 md:pb-28 grain min-h-[46vh] sm:min-h-[52vh] flex items-end bg-ink text-cream">
+    <section className="relative overflow-hidden pt-24 pb-14 sm:pt-32 sm:pb-20 md:pt-40 md:pb-28 grain min-h-[46vh] sm:min-h-[52vh] flex items-end bg-grove text-cream">
       <Media src={bg} className="absolute inset-0" loading="eager" />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-orange/30" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/40" />
+      <div className="absolute inset-0 bg-gradient-to-r from-grove/90 via-grove/65 to-orange/25" />
+      <div className="absolute inset-0 bg-gradient-to-t from-grove/85 via-transparent to-sage/35" />
       <div className="container-premium section-pad relative z-10 max-w-4xl pb-2">
         <Reveal>
           {eyebrow ? <p className="label-mono mb-4">{eyebrow}</p> : null}

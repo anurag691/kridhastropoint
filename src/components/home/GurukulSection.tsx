@@ -14,7 +14,7 @@ export function GurukulSection() {
     <Section id="gurukul" tone="light" className="!py-24 md:!py-32">
       <Reveal className="relative mb-14 overflow-hidden min-h-[16rem] md:min-h-[18rem] rounded-3xl">
         <Media src={images.yogaStudio} className="absolute inset-0" veil="side" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/85 to-orange/25" />
+        <div className="absolute inset-0 bg-gradient-to-r from-grove/80 to-orange/25" />
         <div className="relative z-[2] p-8 md:p-12 max-w-2xl">
           <p className="label-mono mb-3 text-orange-soft">Kridha Gurukul</p>
           <h2 className={`font-display text-3xl md:text-5xl text-cream ${isHi ? 'font-hindi' : ''}`}>

@@ -13,7 +13,7 @@ const tones = {
   light: 'bg-cream text-ink',
   sand: 'bg-sand/70 text-ink',
   mist: 'bg-mist/80 text-ink',
-  dark: 'bg-ink text-cream grain relative overflow-hidden',
+  dark: 'bg-gradient-to-br from-grove via-[#4f7358] to-sage text-cream grain relative overflow-hidden',
   orange: 'bg-gradient-to-br from-orange to-orange-deep text-cream relative overflow-hidden',
 }
 

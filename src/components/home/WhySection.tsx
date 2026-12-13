@@ -26,7 +26,7 @@ export function WhySection() {
           <Reveal key={item.title} delay={i * 0.05}>
             <article className="group relative min-h-[16rem] overflow-hidden rounded-2xl">
               <Media src={whyImages[i]} className="absolute inset-0" imgClassName="group-hover:scale-105" veil="bottom" />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/40 to-orange/10" />
+              <div className="absolute inset-0 bg-gradient-to-t from-grove/80 via-grove/35 to-orange/10" />
               <div className="absolute inset-x-0 bottom-0 z-[2] p-6">
                 <p className="label-mono mb-2 text-orange-soft">0{i + 1}</p>
                 <h3 className={`font-display text-2xl text-cream ${isHi ? 'font-hindi' : ''}`}>{item.title}</h3>

@@ -94,7 +94,7 @@ export const images = {
  * Classroom / academy photos — mapped from whiteboard course titles:
  * Vedic Astrology · Vedic Numerology · Vastu Shastra · Seven Chakras ·
  * Reiki Healing · Mantra Sadhana · Maa Gayatri Sadhana · Hanuman Sadhana ·
- * Sadhana & Paath Program
+ * Sadhana & Paath Program · Karmakand (Purohitya)
  * Palmistry & Face Reading use consultation session photos.
  */
 export const courseImages = {
@@ -109,12 +109,13 @@ export const courseImages = {
   'gayatri-sadhana': '/images/course-gayatri-sadhana.jpg',
   'hanuman-sadhana': '/images/course-hanuman-sadhana.jpg',
   'sadhana-paath': '/images/course-sadhana-paath.jpg',
+  karmakand: '/images/course-karmakand.jpg',
 } as const
 
 /** Gallery sorted by real topic categories */
 export const galleryImages = [
   { src: images.founder, cat: 7, en: 'Pt. Dev Tiwari', hi: 'पं. देव तिवारी' },
-  { src: courseImages.astrology, cat: 2, en: 'Vedic Astrology Course', hi: 'वैदिक ज्योतिष पाठ्यक्रम' },
+  { src: courseImages.astrology, cat: 2, en: 'Basic & Advance Astrology', hi: 'बेसिक व एडवांस ज्योतिष' },
   { src: courseImages.numerology, cat: 2, en: 'Vedic Numerology Course', hi: 'वैदिक अंक ज्योतिष पाठ्यक्रम' },
   { src: courseImages.vastu, cat: 2, en: 'Vastu Shastra Course', hi: 'वास्तु शास्त्र पाठ्यक्रम' },
   { src: courseImages.chakras, cat: 2, en: 'Seven Chakras Course', hi: 'सात चक्र पाठ्यक्रम' },
@@ -123,6 +124,7 @@ export const galleryImages = [
   { src: courseImages['gayatri-sadhana'], cat: 1, en: 'Maa Gayatri Sadhana', hi: 'माँ गायत्री साधना' },
   { src: courseImages['hanuman-sadhana'], cat: 1, en: 'Hanuman Sadhana Program', hi: 'हनुमान साधना कार्यक्रम' },
   { src: courseImages['sadhana-paath'], cat: 1, en: 'Sadhana & Paath Program', hi: 'साधना व पाठ कार्यक्रम' },
+  { src: courseImages.karmakand, cat: 2, en: 'Karmakand (Purohitya) Course', hi: 'कर्मकांड (पुरोहित्य) पाठ्यक्रम' },
   { src: images.palmistry, cat: 3, en: 'Palmistry consultation', hi: 'हस्तरेखा परामर्श' },
   { src: images.faceReading, cat: 3, en: 'Samudrika Shastra: Face Reading', hi: 'समुद्रिक शास्त्र: मुख लक्षण' },
   { src: images.books, cat: 6, en: 'Academy study space', hi: 'अकादमी अध्ययन स्थान' },
