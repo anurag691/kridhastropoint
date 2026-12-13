@@ -55,8 +55,8 @@ export function Navbar() {
             : 'bg-gradient-to-b from-ink/80 to-transparent',
         )}
       >
-        <div className="container-premium section-pad flex h-14 sm:h-16 items-center justify-between gap-2">
-          <Link to="/" className="group min-w-0 flex-1 overflow-hidden pr-2">
+        <div className="container-premium section-pad flex h-14 sm:h-16 items-center gap-2">
+          <Link to="/" className="group min-w-0 flex-1 overflow-hidden">
             <span className="block truncate font-display text-[0.85rem] sm:text-lg md:text-xl leading-tight tracking-[0.03em] text-cream group-hover:text-peach transition-colors">
               KRIDHA ASTRO POINT
             </span>
@@ -65,7 +65,7 @@ export function Navbar() {
             </span>
           </Link>
 
-          <nav className="hidden min-[1400px]:flex shrink-0 items-center gap-3 lg:gap-4" aria-label="Primary">
+          <nav className="hidden min-[1400px]:flex shrink-0 items-center gap-4" aria-label="Primary">
             {links.map((link) => (
               <NavLink
                 key={link.to}
@@ -82,7 +82,7 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
               onClick={toggleLang}
@@ -92,28 +92,23 @@ export function Navbar() {
               {lang === 'en' ? 'हिंदी' : 'EN'}
             </button>
 
-            <a
-              href={wa}
-              target="_blank"
-              rel="noreferrer"
-              className="hidden sm:inline-flex size-9 items-center justify-center rounded-full border border-peach/40 text-peach hover:border-orange hover:text-orange transition-colors min-[1400px]:hidden"
-              aria-label={t.nav.whatsapp}
-            >
-              <MessageCircle className="size-4" />
-            </a>
+            {/* Wrappers required: LinkButton base uses inline-flex, which overrides Tailwind `hidden` */}
+            <div className="hidden min-[1400px]:block">
+              <LinkButton to={wa} external variant="outline-light" size="sm">
+                <MessageCircle className="size-3.5" />
+                {t.nav.whatsapp}
+              </LinkButton>
+            </div>
 
-            <LinkButton to={wa} external variant="outline-light" size="sm" className="hidden min-[1400px]:inline-flex">
-              <MessageCircle className="size-3.5" />
-              {t.nav.whatsapp}
-            </LinkButton>
-
-            <LinkButton to="/contact" variant="primary" size="sm" className="hidden min-[1400px]:inline-flex">
-              {t.nav.book}
-            </LinkButton>
+            <div className="hidden min-[1400px]:block">
+              <LinkButton to="/contact" variant="primary" size="sm">
+                {t.nav.book}
+              </LinkButton>
+            </div>
 
             <button
               type="button"
-              className="inline-flex size-9 items-center justify-center rounded-full border border-peach/40 bg-ink/40 text-cream min-[1400px]:hidden"
+              className="inline-flex size-9 items-center justify-center rounded-full border border-peach/40 bg-ink/50 text-cream min-[1400px]:hidden"
               aria-expanded={open}
               aria-controls="mobile-nav"
               onClick={() => setOpen((v) => !v)}
